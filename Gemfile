@@ -75,4 +75,4 @@ gem "csv", "~> 3.3"
 gem "rubyzip", "~> 3.3"
 
 gem "prawn", "~> 2.4"
-gem "prawn-svg", "~> 0.40.2"
+gem "prawn-svg", "~> 0.40.3"
