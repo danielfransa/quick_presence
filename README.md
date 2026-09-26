@@ -1,5 +1,5 @@
 # QuickPresence
-#### Video Demo En: <https://youtu.be/IvBiG2wLioc>
+#### Video Demo En: <https://youtu.be/koMNkLKCQOw>
 #### Video Demo PT-Br: <https://youtu.be/jfYyVqANi0Y>
 #### Description:
 
@@ -90,7 +90,7 @@ The production setup uses Docker Compose with a prebuilt Rails image, Caddy for 
 
 ## Acknowledgements
 
-This project was created as a CS50x final project. I used AI assistance during development as a programming helper for code review, debugging, documentation, and implementation planning, while keeping the project design, decisions, testing, and final responsibility my own.
+This project was created as a CS50x final project. AI tools assisted with coding, refactoring, debugging, testing, and documentation. I defined the project's requirements and architecture, made its design, scope, privacy, and technology decisions, reviewed and tested the suggested implementations, and retain final responsibility for the project and its source code. This use is also disclosed in a comment in `config/application.rb` so that the acknowledgement accompanies the submitted code.
 
 ## License
 

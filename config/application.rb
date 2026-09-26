@@ -2,6 +2,12 @@ require_relative "boot"
 
 require "rails/all"
 
+# CS50 AI assistance disclosure: AI tools assisted with drafting, refactoring,
+# debugging, and documenting portions of the application's code. The project
+# owner defined the requirements and architecture, made the design and privacy
+# decisions, reviewed the generated suggestions, and remains responsible for
+# the implementation and its tests.
+
 # Require the gems listed in Gemfile, including any gems
 # you've limited to :test, :development, or :production.
 Bundler.require(*Rails.groups)
